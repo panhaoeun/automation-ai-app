@@ -1,3 +1,4 @@
+```
 ai_auto_poster/
 │
 ├── config/
@@ -42,3 +43,4 @@ ai_auto_poster/
 ├── requirements.txt             # Python dependencies
 ├── README.md                    # Project documentation
 └── .env                         # Environment variables (API keys, secrets)
+```
